@@ -22,6 +22,12 @@ best practices for javascript projects.
 ### React/JSX
 [Airbnb React/JSX Style Guide](https://github.com/airbnb/javascript/tree/master/react).
 
+### CSS
+[BEM methodology](http://getbem.com/introduction/).
+
+[Airbnb CSS-in-JavaScript Style Guide](https://github.com/airbnb/javascript/tree/master/css-in-javascript)
+
+
 
 
 
