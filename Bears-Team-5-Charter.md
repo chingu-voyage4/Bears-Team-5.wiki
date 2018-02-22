@@ -13,6 +13,8 @@ and [Voyage Roadmap](https://github.com/Chingu-cohorts/voyage-wiki/wiki/Voyage-R
 * [waffle.io](https://waffle.io/chingu-voyage4/Bears-Team-5) is our task board, this is where 
 we will document our [user stories](https://en.wikipedia.org/wiki/User_story) 
 
+* Meeting: We will meet on discord every week, for now on Saturday evening, and if necessary more often throughout the week.
+
 # Standards
 
 ### General standards
