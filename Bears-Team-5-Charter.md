@@ -15,10 +15,6 @@ we will document our [user stories](https://en.wikipedia.org/wiki/User_story)
 
 * Meeting: We will meet on discord every week, for now on Saturday evening, and if necessary more often throughout the week.
 
-* To keep the code clean we will only merge branches to the main branch after testing the branch, and at least one other group member has also tested the branch.
-
-* We will add as many comprehensive and comprehensible comments to our code as necessary, and also describe all edits as well as possible, so everyone understands what is going on.
-
 # Standards
 
 ### General standards
