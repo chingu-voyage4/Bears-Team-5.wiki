@@ -29,6 +29,14 @@ best practices for javascript projects.
 
 [Airbnb CSS-in-JavaScript Style Guide](https://github.com/airbnb/javascript/tree/master/css-in-javascript)
 
+# MVP
+the following are the main project functionalities:
+* CRU* users
+* CRUD articles
+* CR*D comments
+* like articles
+* follow/unfollow users
+
 
 
 
