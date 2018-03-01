@@ -32,10 +32,14 @@ best practices for javascript projects.
 # MVP
 the following are the main project functionalities:
 * CRU* users
+  * sign in / sign up / sign out
+  * update username, password, bio, avatar
+  * follow/unfollow users
 * CRUD articles
+  * post/delete/get articles
+  * get lists of articles
+  * like/unlike articles
 * CR*D comments
-* like articles
-* follow/unfollow users
 
 
 
